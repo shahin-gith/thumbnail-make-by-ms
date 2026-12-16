@@ -37,7 +37,8 @@ Write a config JSON (template in `SKILL.md`), then:
 python3 scripts/compose_thumbnail.py config.json
 ```
 
-Output: `1280×720` PNG plus a `-168px.png` check strip. View both, fix,
+Output: `1280×720` horizontal PNG (or `1080×1920` vertical 9:16 for
+Reels/Shorts covers, see SKILL.md §7) plus a `-168px.png` check strip. View both, fix,
 get channel-owner approval before upload. A/B variants: change one variable
 only (emotion / subject / text / layout).
 
@@ -46,6 +47,7 @@ only (emotion / subject / text / layout).
 ![Tech battery example](examples/thumb1-tech-battery.png)
 ![Payslip example](examples/thumb2-sg-payslip.png)
 ![Border example](examples/thumb3-jonoghon-border.png)
+![Vertical example](examples/thumb-vertical-tech-battery.png)
 ![Test thumbnail](examples/test-thumb.png)
 
 ## Structure

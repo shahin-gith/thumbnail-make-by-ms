@@ -1,7 +1,7 @@
 ---
 name: photoshop-thumbnail-by-ms
-description: Professional Photoshop-style thumbnails by layer compositing — stock background plate, cut-out subject with outline/glow/shadow, code-set bold Bengali text. No full-AI image, so no AI look. Approved sample style, version 1.0.0.
-version: 1.0.0
+description: Professional Photoshop-style thumbnails by layer compositing — stock background plate, cut-out subject with outline/glow/shadow, code-set bold Bengali text. No full-AI image, so no AI look. Approved sample style, version 1.1.0 (horizontal + vertical).
+version: 1.1.0
 ---
 
 # Photoshop Thumbnail by MS
@@ -60,4 +60,14 @@ Don't: full-AI thumbnail image; AI gradient default look; generated text inside 
 ```
 Checklist: ☐ promise 2–4 words ☐ exact subject, no wrong brand/poster ☐ background copyright-free, rotated ☐ outline/glow/shadow on subject ☐ text stroke+shadow, accent word ☐ pill corner ☐ 168px readable ☐ no tofu/overlap ☐ shown to the channel owner, approved before upload.
 
-Examples: `examples/thumb1-tech-battery.png`, `thumb2-sg-payslip.png`, `thumb3-jonoghon-border.png` .
+Examples: `examples/thumb1-tech-battery.png`, `thumb2-sg-payslip.png`, `thumb3-jonoghon-border.png`, `thumb-vertical-tech-battery.png`.
+
+
+## 7. Vertical thumbnail (9:16)
+For Reels/Shorts covers: 1080×1920. Layout top→bottom: page-name pill
+top-centre → headline 2 lines (number/hook line + accent word huge,
+Latin units like mAh in Latin font) → one-line sub-question → subject
+large centre with white outline/shadow and glow behind → badge pill
+bottom-centre. Keep headline/subject inside centre safe zone (platform
+UI covers top/bottom edges in feed). Check at 168px wide. Example:
+`examples/thumb-vertical-tech-battery.png`.
